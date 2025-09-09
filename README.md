@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Frontend development (HTML, CSS, JavaScript, React) Backend with Node.js & MongoDB AI/ML model development using Python Tools like Git, GitHub, and VSCode**
 
-- 📫 How to reach me **pratikshingade15@gmail.com**
+- 📫 How to reach me **omkarkoli5361@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
